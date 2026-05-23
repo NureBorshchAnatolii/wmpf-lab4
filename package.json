@@ -1,0 +1,31 @@
+{
+  "name": "wmpf-lab4",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node index.js",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev",
+    "prisma:push": "prisma db push",
+    "seed": "node prisma/seed.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NureBorshchAnatolii/wmpf-lab4.git"
+  },
+  "author": "Anatolii-Borshch",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/NureBorshchAnatolii/wmpf-lab4/issues"
+  },
+  "homepage": "https://github.com/NureBorshchAnatolii/wmpf-lab4#readme",
+  "dependencies": {
+    "@prisma/client": "^6.0.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "prisma": "^6.0.0",
+    "swagger-jsdoc": "^6.3.0",
+    "swagger-ui-express": "^5.0.1"
+  }
+}
